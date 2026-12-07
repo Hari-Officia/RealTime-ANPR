@@ -1,0 +1,13 @@
+# Local-only MediaMTX configuration for development/testing.
+# Anonymous publishing/reading is enabled on loopback only; do not expose this
+# listener to an untrusted network.
+
+rtspAddress: 127.0.0.1:8554
+
+paths:
+  all:
+    # Allows local test publishers to provide a stream.
+    source: publisher
+    sourceOnDemand: no
+    runOnReady: ""
+    runOnNotReady: ""
